@@ -1,17 +1,11 @@
 # HYDROVORA – USER GUIDE
-
-**Smarter Water. Smarter Solutions.**
-
 **Live Application:** https://hydrova-three.vercel.app
 
 ## 1. Introduction
-
 HYDROVORA is a prototype designed to improve desalination brine management in Al Dhafra, UAE. It helps farms estimate the amount of brine they produce, submit collection requests, and connect with suitable collection providers.
-
 The platform also allows providers to manage collection activities, upload disposal evidence, and enables administrators to review records and monitor the process.
 
 ## 2. Getting Started
-
 1. Open the HYDROVORA application using the link above.
 2. Explore the landing page to understand the project's purpose.
 3. Select the dashboard you want to explore:
@@ -23,11 +17,9 @@ The platform also allows providers to manage collection activities, upload dispo
 The prototype uses demonstration data. Some actions may update shared demo records.
 
 ## 3. Farm Dashboard – Calculating Brine and Submitting Requests
-
 The Farm Dashboard helps estimate the amount of brine generated from desalination.
 
 **How to use it:**
-
 1. Open the Farm Dashboard.
 2. Enter the feedwater volume.
 3. Enter the water recovery rate.
@@ -38,11 +30,9 @@ The Farm Dashboard helps estimate the amount of brine generated from desalinatio
 8. Submit the request if the option is available.
 
 **How the calculation works:**
-
 Brine Volume = Feedwater Volume × (1 − Recovery Rate)
 
 For example:
-
 - Feedwater volume: 100 m³
 - Recovery rate: 40%
 - Estimated brine volume: 60 m³
@@ -50,11 +40,9 @@ For example:
 This calculation helps farms understand the approximate amount of brine that may require management.
 
 ## 4. Provider Dashboard – Reviewing Collection Opportunities
-
 The Provider Dashboard helps collection providers review suitable collection requests.
 
 **How to use it:**
-
 1. Open the Provider Dashboard.
 2. Review the available matching suggestions.
 3. Select a suggested collection batch.
@@ -66,11 +54,9 @@ The Provider Dashboard helps collection providers review suitable collection req
 The matching engine suggests compatible requests based on the information provided. It does not confirm chemical compatibility or authorize physical collection.
 
 ## 5. Disposal Evidence
-
 The platform allows providers to upload disposal evidence for a collection batch.
 
 **How to use it:**
-
 1. Open the relevant collection batch.
 2. Locate the disposal evidence upload section.
 3. Select an available PDF, JPG, or PNG file.
@@ -80,11 +66,9 @@ The platform allows providers to upload disposal evidence for a collection batch
 Use only sample or non-sensitive files when exploring the prototype.
 
 ## 6. Admin Dashboard – Reviewing Evidence
-
 The Admin Dashboard supports the review of uploaded disposal evidence.
 
 **How to use it:**
-
 1. Open the Admin Dashboard.
 2. Find the disposal evidence records.
 3. Review the submitted evidence.
@@ -93,11 +77,9 @@ The Admin Dashboard supports the review of uploaded disposal evidence.
 6. Review the status and recorded review information.
 
 ## 7. Reports Dashboard – Monitoring Activity
-
 The Reports Dashboard provides an overview of the demonstration data.
 
 Users can explore:
-
 - Reported brine volume.
 - Collected brine volume.
 - Evidence-verified volume.
@@ -109,7 +91,6 @@ Users can explore:
 These figures represent prototype records and should not be interpreted as independently verified environmental outcomes.
 
 ## 8. Important Information
-
 HYDROVORA is currently a demonstration prototype using synthetic data. Its matching engine provides preliminary suggestions based on operational information. It does not perform laboratory testing, confirm that different brine streams are safe to mix, provide permits, or authorize disposal.
 
 Real-world brine handling requires appropriate chemical assessment, regulatory approval, and qualified service providers.
